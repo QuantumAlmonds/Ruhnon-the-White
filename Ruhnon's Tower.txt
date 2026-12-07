@@ -14,8 +14,3 @@ A gleaming spire of alabaster and opal that rises from a small island just offsh
 - Underwater foundations housing oceanic magical research
 - Self-renewing architecture that periodically sheds its outer layers
 
-## Potential Hooks
-- The tower's beacon has begun to flicker and ships are getting lost
-- Strange creatures have been seen emerging from the underwater sections
-- A portal in the upper chamber has become unstable, causing dimensional anomalies
-- The tower has begun its shedding cycle prematurely, suggesting something is wrong 
